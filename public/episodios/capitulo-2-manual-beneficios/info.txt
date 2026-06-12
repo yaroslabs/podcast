@@ -1,0 +1,5 @@
+Título: Manual de Beneficios
+Descripción: Conoce en detalle los beneficios disponibles para los colaboradores: alcances, condiciones y procedimientos para acceder a cada uno de ellos, sus condiciones y el procedimiento para solicitarlos.
+Fecha: 2025-10-15
+Documentos:
+- Manual de Beneficios para Colaboradores

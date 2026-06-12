@@ -1,0 +1,6 @@
+Título: Procedimientos de Asesoría Psicosocial
+Descripción: En este episodio se analizan los procedimientos de implementación y vigilancia psicosocial, explicando sus objetivos, actividades, responsables y diferencias.
+Fecha: 2025-09-01
+Documentos:
+- Procedimiento de Implementación del Protocolo de Vigilancia de Riesgos Psicosociales
+- Procedimiento del Programa de Vigilancia de Riesgos Psicosociales
